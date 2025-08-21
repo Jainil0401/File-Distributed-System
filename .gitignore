@@ -1,0 +1,7 @@
+echo "*.o
+*.out
+*.exe
+*.log
+*.swp
+.DS_Store
+" > .gitignore
